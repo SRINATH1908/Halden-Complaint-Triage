@@ -1,0 +1,2 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,majority_class_baseline_accuracy
+TF-IDF + Logistic Regression,0.8,0.8444940476190477,0.8,0.8016462703962703,0.125

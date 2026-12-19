@@ -1,0 +1,9 @@
+desk,precision,recall,f1_score
+Bank and transfers,0.7143,1.0,0.8333
+Cards,1.0,0.8,0.8889
+Credit reporting,0.7143,1.0,0.8333
+Debt collection,0.8,0.8,0.8
+Mortgage,1.0,1.0,1.0
+Other lending,1.0,0.6,0.75
+Student loan,1.0,0.8,0.8889
+Vehicle loan,1.0,1.0,1.0

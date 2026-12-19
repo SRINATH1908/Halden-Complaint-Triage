@@ -1,0 +1,41 @@
+complaint_id,desk,predicted_desk,correct
+8314524,Mortgage,Mortgage,True
+8395441,Vehicle loan,Vehicle loan,True
+7807470,Other lending,Other lending,True
+8515454,Student loan,Credit reporting,False
+8318598,Cards,Cards,True
+7869183,Student loan,Student loan,True
+8664939,Credit reporting,Credit reporting,True
+7948996,Mortgage,Mortgage,True
+8464063,Credit reporting,Credit reporting,True
+8499592,Bank and transfers,Bank and transfers,True
+7574262,Student loan,Student loan,True
+7974890,Student loan,Student loan,True
+7959928,Debt collection,Credit reporting,False
+7647547,Bank and transfers,Bank and transfers,True
+8524421,Vehicle loan,Debt collection,False
+7852204,Credit reporting,Credit reporting,True
+7563026,Cards,Cards,True
+7706442,Cards,Bank and transfers,False
+8423236,Vehicle loan,Vehicle loan,True
+8533206,Bank and transfers,Bank and transfers,True
+7851142,Other lending,Debt collection,False
+7597335,Vehicle loan,Vehicle loan,True
+8084911,Debt collection,Debt collection,True
+8182844,Mortgage,Mortgage,True
+8339473,Mortgage,Mortgage,True
+8053753,Credit reporting,Credit reporting,True
+7630921,Debt collection,Debt collection,True
+8184595,Other lending,Other lending,True
+8662223,Bank and transfers,Bank and transfers,True
+7908337,Student loan,Student loan,True
+8578142,Vehicle loan,Vehicle loan,True
+7980392,Mortgage,Cards,False
+8119517,Other lending,Other lending,True
+7569415,Bank and transfers,Bank and transfers,True
+7553628,Other lending,Bank and transfers,False
+7726449,Cards,Cards,True
+8049148,Debt collection,Debt collection,True
+8335652,Credit reporting,Credit reporting,True
+7571762,Debt collection,Debt collection,True
+7976882,Cards,Credit reporting,False
